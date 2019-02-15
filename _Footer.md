@@ -1,0 +1,54 @@
+* Google Plus: https://plus.google.com/+UniblogOficial
+* Youtube: https://www.youtube.com/channel/UCUR5-1lcfkhFHQiXhitI7Cw/
+* Vimeo: https://vimeo.com/uniblog
+* Blogspot: https://uniblogoficial.blogspot.com/
+* Facebook: https://www.facebook.com/uniblog/
+* Instagram: https://www.instagram.com/uniblog_oficial/
+* Pinterest: https://br.pinterest.com/uniblogoficial/
+* Twitter: https://twitter.com/UniblogOficial
+* Linkedin: https://www.linkedin.com/in/ulices-barbosa/
+* Wordpress: https://uniblog.video.blog/
+* Gravatar: https://pt.gravatar.com/uniblogoficial
+* Tumblr: https://uniblogoficial.tumblr.com/
+* Weebly:https://uniblogoficial.weebly.com/
+* Diigo: https://www.diigo.com/profile/uniblog
+* Drive:https://drive.google.com/drive/folders/14-1vmqYgqyL0vKbqv7hxSxKEShYBsS1I
+* Dropbox: https://www.dropbox.com/sh/0g2is0x8hb715qj/AABkRQ9eGQ0W0Dqvuv1YI2HSa?dl=0
+* AppBox: https://app.box.com/s/ch3n91vzahv7lgh3xu4mkwsggt5dzjvy
+* Onenote: https://1drv.ms/f/s!AuQ4DD7YWRmJdJwTLR1G65_YfBY
+* Carbonmade: https://uniblogoficial.carbonmade.com/
+* Evernote: https://www.evernote.com/pub/uniblogoficial/uniblognews
+* Newsblur: http://newsblur.com/site/7348714/uniblog
+* Flickr: https://www.flickr.com/photos/168282724@N05/
+* 500px: https://500px.com/uniblog
+* GitHub: https://github.com/Uniblog/home/wiki
+* Instapaper: https://www.instapaper.com/p/uniblog
+* Pocket: https://getpocket.com/@uniblog
+* Jimdofree: https://uniblogoficial.jimdofree.com/
+* Awardspace: http://uniblog.mypressonline.com/
+* Administradores: http://www.administradores.com.br/u/uniblog
+* About.me: https://about.me/uniblog
+* Change.org: https://www.change.org/p/todos-mais-variedades-em-blogs
+* Colours Lovers: https://www.colourlovers.com/lover/uniblog
+* Disqus: https://disqus.com/by/UniblogOficial/
+* Empreendemia: http://www.empreendemia.com.br/e/uniblog
+* Folkd: http://www.folkd.com/user/uniblog
+* Minds: https://www.minds.com/uniblog
+* Negocio.site: https://uniblog.negocio.site/
+* Flipboard: https://flipboard.com/@Uniblog
+* Sites.google: https://sites.google.com/site/uniblogoficial/
+* Womenalia: https://www.womenalia.com/wo/uniblog
+* Typepad: https://profile.typepad.com/uniblog
+* IFTTT: https://ifttt.com/p/uniblogoficial
+* FeedBurner: http://feeds.feedburner.com/uniblogoficial
+* Feedly: https://feedly.com/i/subscription/feed/http://www.uniblog.com.br/feed/
+* Feedbucket: http://feedbucket.com/?src=http://www.uniblog.com.br/
+* Reddit: https://www.reddit.com/user/Uniblog
+* Nimbus: https://nimb.ws/R0PxHA
+* Alternion: http://www.alternion.com/users/uniblog/
+* Feedspot: https://www.feedspot.com/folder/1050960
+* Inoreader: https://www.inoreader.com/bundle/0014cd63de8a
+* Toodledo: https://www.toodledo.com/public/td5c66b528c494e/0/0/list.html
+* Quip: https://quip.com/IkxWAllcVAxX
+* Trello: https://trello.com/b/FllX3DxL/uniblog-news
+* SpecificFeeds: https://www.specificfeeds.com/user/uniblog
